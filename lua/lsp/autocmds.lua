@@ -11,7 +11,7 @@ autocmd("LspAttach", {
             return
         end
 
-        vim.g.current_attached_lsp = client.name or "No LSP"
+        vim.g.current_attached_lsp = client.name
     end,
 })
 

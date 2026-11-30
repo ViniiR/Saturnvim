@@ -6,8 +6,6 @@
 
 local config = require("lsp.config")
 
-vim.g.current_attached_lsp = "No LSP"
-
 --- @type string[]
 local servers = {
     "ts_ls",

@@ -69,7 +69,7 @@ return {
                 },
             },
             function()
-                local has_lsp = vim.g.current_attached_lsp ~= nil and vim.g.current_attached_lsp ~= "No LSP"
+                local has_lsp = vim.g.current_attached_lsp ~= nil
                 local str = ""
 
                 local is_in_nix_shell = vim.env.IN_NIX_SHELL ~= nil
