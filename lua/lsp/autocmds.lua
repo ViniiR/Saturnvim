@@ -1,6 +1,6 @@
 -- NOTE: file loaded by lsp/init.lua
 
-local semantic_tokens = require("lsp.semantic_tokens")
+local semantic_tokens = require("lsp.semantic-tokens")
 local autocmd = vim.api.nvim_create_autocmd
 
 -- Set display variable for lualine

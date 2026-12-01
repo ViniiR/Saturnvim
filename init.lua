@@ -7,4 +7,4 @@ require("highlight")
 require("macros")
 require("unique")
 -- NOTE: Semantic tokens are intentionally last
-require("lsp.semantic_tokens"):sanitize()
+require("lsp.semantic-tokens"):sanitize()
