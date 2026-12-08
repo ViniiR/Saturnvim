@@ -15,6 +15,13 @@ autocmd("LspAttach", {
     end,
 })
 
+-- Make w, W, b, B, e, E, ge, and gE consistent across all buffers
+autocmd("LspAttach", {
+    callback = function(_)
+        vim.opt.iskeyword = "@,48-57,_,192-255" -- default value
+    end,
+})
+
 -- Ensure rust-analyzer is started within a nix-shell
 autocmd("LspAttach", {
     callback = function(args)
