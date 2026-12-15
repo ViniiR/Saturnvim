@@ -37,6 +37,9 @@ highlights["IlluminatedWordWrite"] = { bold = false, bg = theme.colors.illuminat
 highlights["@comment.error.comment"] = { link = "VFixme" }
 highlights["@comment.todo.comment"] = { link = "VTodo" }
 
+-- spell
+highlights["SpellBad"] = { undercurl = true, sp = "#2b6f77" }
+
 --lsp hover
 highlights["FloatBorder"] = { link = "CmpFloatBorder" }
 highlights["NormalFloat"] = { link = "CmpNormal" }
